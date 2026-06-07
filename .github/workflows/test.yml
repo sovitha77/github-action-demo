@@ -1,0 +1,14 @@
+On : workflow_dispatch(manually)
+
+On : schedule :
+Cron : ‘0 0 * * *’
+
+
+Git add .
+Git commit -m “test”
+Git push
+
+Jobs :
+Test 
+Build
+Deploy :
